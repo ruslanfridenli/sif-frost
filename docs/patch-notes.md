@@ -34,3 +34,4 @@
 - patch 33 — sif frost — rust stats cli
 - patch 34 — sif frost — rust stats cli
 - patch 35 — sif frost — rust stats cli
+- patch 36 — sif frost — rust stats cli
