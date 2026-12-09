@@ -8,3 +8,4 @@
 - patch 7 — sif frost — rust stats cli
 - patch 8 — sif frost — rust stats cli
 - patch 9 — sif frost — rust stats cli
+- patch 10 — sif frost — rust stats cli
