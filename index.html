@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sif Frost — rust stats cli</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>◈ sif frost</h1><nav class="lang"><button data-lang="en" class="on">EN</button><button data-lang="de">DE</button></nav></header>
+<main><div class="sd">
+<section class="card"><h2 data-i="about">about</h2><p data-i="abouttext"></p>
+<p class="run"><code data-i="runlabel"></code> <code class="cmd">rustc main.rs -o stats &amp;&amp; ./stats</code></p>
+<h2 data-i="source">source — main.rs</h2><pre class="code">fn main() {
+    let d = [12.5_f64, 7.0, 23.75, 4.5, 18.0, 9.25, 31.0];
+    let sum: f64 = d.iter().sum();
+    let min = d.iter().cloned().fold(f64::INFINITY, f64::min);
+    let max = d.iter().cloned().fold(f64::NEG_INFINITY, f64::max);
+    println!("count : {}", d.len());
+    println!("sum   : {:.2}", sum);
+    println!("mean  : {:.2}", sum / d.len() as f64);
+    println!("min   : {:.2}", min);
+    println!("max   : {:.2}", max);
+}</pre></section>
+<section class="card"><h2 data-i="output">sample output</h2><pre class="out">count : 7
+sum   : 106.00
+mean  : 15.14
+min   : 4.50
+max   : 31.00</pre>
+<h2 data-i="why">why rust?</h2><p data-i="whytext"></p>
+<h2 data-i="features">features</h2><ul id="flist"></ul></section>
+</div></main><script src="app.js"></script></body></html>
