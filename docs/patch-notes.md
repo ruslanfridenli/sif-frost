@@ -52,3 +52,4 @@
 - patch 51 — sif frost — rust stats cli
 - patch 52 — sif frost — rust stats cli
 - patch 53 — sif frost — rust stats cli
+- patch 54 — sif frost — rust stats cli
