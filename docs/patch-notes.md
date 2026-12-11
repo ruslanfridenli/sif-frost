@@ -75,3 +75,4 @@
 - patch 19 — sif frost — rust stats cli
 - patch 20 — sif frost — rust stats cli
 - patch 21 — sif frost — rust stats cli
+- patch 22 — sif frost — rust stats cli
