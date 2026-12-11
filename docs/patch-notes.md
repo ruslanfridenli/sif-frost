@@ -59,3 +59,4 @@
 - patch 3 — sif frost — rust stats cli
 - patch 4 — sif frost — rust stats cli
 - patch 5 — sif frost — rust stats cli
+- patch 6 — sif frost — rust stats cli
