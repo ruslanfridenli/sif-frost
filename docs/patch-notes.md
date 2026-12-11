@@ -102,3 +102,4 @@
 - patch 46 — sif frost — rust stats cli
 - patch 47 — sif frost — rust stats cli
 - patch 48 — sif frost — rust stats cli
+- patch 61 — sif frost — rust stats cli
